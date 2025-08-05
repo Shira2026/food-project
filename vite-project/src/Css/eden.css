@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+.eden-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: #2e2e2e;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  position: relative;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+  background-color: #fdfaf6;
+}
+
+  
+ 
+  

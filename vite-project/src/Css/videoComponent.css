@@ -1,0 +1,21 @@
+.video-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.video-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 1200px; /* קובע את הרוחב המקסימלי של השורה */
+}
+
+.video-row video {
+    flex: 1; /* כל וידאו יתפוס חלק שווה של המרחב */
+    max-width: 380px; /* מגביל את הרוחב של כל וידאו */
+    object-fit: cover; /* למנוע עיוות במידות של הסרטון */
+}

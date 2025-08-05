@@ -1,0 +1,32 @@
+[
+    {
+        "recordCode": "R001",
+        "productCode": "3240",
+        "orderCode": "O001",
+        "quantity": 3
+    },
+    {
+        "recordCode": "R002",
+        "productCode": "3248",
+        "orderCode": "O002",
+        "quantity": 1
+    },
+    {
+        "recordCode": "R003",
+        "productCode": "3253",
+        "orderCode": "O003",
+        "quantity": 5
+    },
+    {
+        "recordCode": "R004",
+        "productCode": "1234",
+        "orderCode": "O004",
+        "quantity": 2
+    },
+    {
+        "recordCode": "R005",
+        "productCode": "9816",
+        "orderCode": "O005",
+        "quantity": 4
+    }
+]

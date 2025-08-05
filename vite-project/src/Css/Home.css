@@ -1,0 +1,52 @@
+body {
+    margin: 0; /* מונע חפיפה של התוכן עם התפריט */
+    overflow-x: hidden;
+
+}
+.hero-section {
+    height: 100vh; /* גובה מלא של המסך */
+    /* width: 100vw; רוחב מלא של המסך */
+    max-width: 100%; /* מבטיח שהתמונה לא תחרוג מהרוחב */
+    overflow: hidden; /* מונע גלילה אופקית */
+    background-image: url('images/French/cream cheese croissant.jpg'); /* נתיב לתמונה */
+    background-size: cover; /* פריסה מלאה שמכסה את כל השטח */
+    background-position: center; /* מיקום מרכזי */
+    background-repeat: no-repeat; /* ביטול חזרה על התמונה */
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    padding-top: 70px; /* רווח כדי שהתוכן לא יתחבא מתחת לתפריט */
+    color: white; /* צבע הכיתוב */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* הצללה לכיתוב */
+    font-size: 48px; /* גודל הכותרת */
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; /* מונע חישוב מרווחים חיצוניים */
+}
+.admin-image {
+    height: calc(100vh - 60px); /* גובה הדף פחות גובה התפריט */
+    width: 100vw;
+    background-image: url('images/2L.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* מוסיף אפקט פרלקס עדין וגם שומר חדות */
+    image-rendering: auto; /* בברירת מחדל רינדור איכותי */
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    font-size: 48px;
+    font-weight: bold;
+    box-sizing: border-box;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+
+
+

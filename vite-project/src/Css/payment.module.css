@@ -1,0 +1,105 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #fef6ff; /* צבע רקע עדין */
+    min-height: 100vh;
+}
+
+.card {
+    background: #fff0f6; /* כרטיס ורדרד בהיר */
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(204, 153, 255, 0.15);
+}
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #6a0572; /* כותרת בצבע עמוק יותר */
+    margin-bottom: 24px;
+}
+
+.methodSelector {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.method {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    margin: 0 5px;
+    background-color: #fce4ec; /* ורוד בהיר */
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 500;
+    color: #6a0572;
+}
+
+.method:hover {
+    background-color: #f8bbd0;
+}
+
+.active {
+    background-color: #ba68c8;
+    color: white;
+    transform: scale(1.03);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ce93d8;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.2s;
+    background-color: #fff;
+    color: #4a004e;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #ab47bc;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+.paypalInfo {
+    text-align: center;
+    font-size: 16px;
+    color: #6a0572;
+}
+.payButton {
+    background: linear-gradient(135deg, #ce93d8, #ba68c8); /* מעבר צבעים */
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 10px;
+}
+
+.payButton:hover {
+    background: linear-gradient(135deg, #ba68c8, #ab47bc); /* גוון יותר עמוק בהובר */
+    transform: scale(1.02);
+}

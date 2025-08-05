@@ -1,0 +1,62 @@
+[
+    {
+        "userCode": "U001",
+        "username": "john_doe",
+        "email": "john.doe@gmail.com",
+        "password": "123456",
+        "street": "Main Street",
+        "city": "New York",
+        "houseNumber": 12,
+        "phoneNumber": "123-456-7890",
+        "status": "active",
+        "isAdmin": true
+    },
+    {
+        "userCode": "U002",
+        "username": "jane_smith",
+        "email": "jane.smith@gmail.com",
+        "password": "securePass456",
+        "street": "Elm Street",
+        "city": "Los Angeles",
+        "houseNumber": 45,
+        "phoneNumber": "987-654-3210",
+        "status": "inactive",
+        "isAdmin": false
+    },
+    {
+        "userCode": "U003",
+        "username": "mike_brown",
+        "email": "mike.brown@gmail.com",
+        "password": "mikePass789",
+        "street": "Oak Avenue",
+        "city": "Chicago",
+        "houseNumber": 67,
+        "phoneNumber": "456-789-1234",
+        "status": "active",
+        "isAdmin": false
+    },
+    {
+        "userCode": "U004",
+        "username": "emily_white",
+        "email": "emily.white@gmail.com",
+        "password": "emilySecure321",
+        "street": "Pine Road",
+        "city": "Houston",
+        "houseNumber": 89,
+        "phoneNumber": "321-654-9870",
+        "status": "active",
+        "isAdmin": false
+    },
+    {
+        "userCode": "U005",
+        "username": "shira_alfasy",
+        "email": "shira20@gmail.com",
+        "password": "chrisPass987",
+        "street": "Cedar Lane",
+        "city": "Phoenix",
+        "houseNumber": 23,
+        "phoneNumber": "654-321-0987",
+        "status": "inactive",
+        "isAdmin": false
+    }
+]

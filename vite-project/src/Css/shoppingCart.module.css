@@ -1,0 +1,125 @@
+.shoppingCartContainer {
+    background-color: #ffffff;
+    padding: 2rem;
+    /* max-width: 50rem; */
+    margin: 0 auto;
+    border-radius: 1rem;
+     width: 100vw;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.shoppingCartTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+.productItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    gap: 1rem;
+    height: 100px; /* תוכל לשנות את הגובה כאן */
+}
+ul {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+.emptyCartWrapper {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.emptyCartMessage {
+    font-size: 1.8rem;
+    color: #777;
+    margin-bottom: 1rem;
+}
+
+.backToShopButton {
+    padding: 0.5rem 1rem;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+.productImage {
+    width: 100px; /* תתאים לרוחב קבוע */
+    height: 100%; /* יתפוס את כל הגובה של .productItem */
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+
+.productDetails {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end; 
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.productName {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.productPrice {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #10b981;
+}
+
+.totalPrice {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+
+}
+.shoppingCartWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem; /* רווח בין הרשימה לסיכום */
+}
+
+.tashlom {
+    width: 20rem;
+    padding: 1.5rem;
+    background: #f9fafb;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.purchaseButton {
+    display: block;
+    width: 100%;
+    margin-top: 1.5rem;
+    background-color: #10b981;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.purchaseButton:hover {
+    background-color: #059669;
+}

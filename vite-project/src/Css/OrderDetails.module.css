@@ -1,0 +1,120 @@
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    direction: rtl;
+    text-align: right;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .title {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+  }
+  
+  .details {
+    background-color: #f6f8fa;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #444;
+  }
+  
+  .details p {
+    margin: 0.3rem 0;
+  }
+  
+  .subTitle {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #444;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 0.4rem;
+  }
+  
+  .productList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .productItem {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 0.7rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fdfdfd;
+    transition: box-shadow 0.2s ease;
+  }
+  
+  .productItem:hover {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  }
+  
+  .productName,
+  .productCode,
+  .productQuantity,
+  .productPrice {
+    flex: 1 1 45%;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .actions {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .deleteButton,
+  .backButton {
+    padding: 0.7rem 1.4rem;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .deleteButton {
+    background-color: #dc3545;
+    color: #fff;
+  }
+  
+  .deleteButton:hover {
+    background-color: #c82333;
+  }
+  
+  .backButton {
+    background-color: #6c757d;
+    color: #fff;
+  }
+  
+  .backButton:hover {
+    background-color: #5a6268;
+  }
+  
+  .loading {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #666;
+    margin-top: 4rem;
+  }
+  

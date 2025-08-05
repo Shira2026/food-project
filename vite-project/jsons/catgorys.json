@@ -1,0 +1,71 @@
+[
+    {
+      "categoryCode": "1",
+      "categoryName": "Appetizers",
+      "isActive": true,
+      "location": "0",
+      "image":""
+    },
+    {
+      "categoryCode": "2",
+      "categoryName": "Main Courses",
+      "isActive": true,
+      "location": "0",
+      "image":""
+    },
+    {
+      "categoryCode": "3",
+      "categoryName": "Desserts",
+      "isActive": false,
+      "location": "0",
+      "image":""
+    },
+    {
+      "categoryCode": "4",
+      "categoryName": "Drinks",
+      "isActive": true,
+      "location": "0",
+      "image":""
+    },
+    {
+      "categoryCode": "5",
+      "categoryName": "Italian",
+      "isActive": true,
+      "location": "1",
+      "image": "images/Italian/Creamed potato.jpg"
+    },
+    {
+      "categoryCode": "6",
+      "categoryName": "Greek",
+      "isActive": true,
+      "location": "1",
+      "image": "images/Greek/Greek salad6.webp"
+    },
+    {
+      "categoryCode": "7",
+      "categoryName": "French",
+      "isActive": true,
+      "location": "1",
+      "image": "images/French/chocolate croissant.jpg"
+    },
+    {
+      "categoryCode": "8",
+      "categoryName": "Japanese",
+      "isActive": true,
+      "location": "1",
+      "image": "images/Japanese/soshi.jpg"
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+  ]
+  

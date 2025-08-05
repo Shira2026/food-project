@@ -1,0 +1,643 @@
+[
+    {
+        "code": "3240",
+        "name": "Croissant",
+        "description":"A buttery, flaky croissant, a staple of traditional French cuisine.",
+        "image_url": "images/French/croissant.webp",
+        "price": 3.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3241",
+        "name": "Macaron",
+        "description": "A delicate and colorful French macaron, made with a crisp almond meringue shell and a soft, flavorful filling. This classic dessert is light, sweet, and melts in your mouth with every bite.Perfect as a gift, a treat for yourself, or a sophisticated addition to any celebration.Key Ingredients: Almond flour, egg whites, sugar, powdered sugar, and flavored cream filling.Allergens: Contains almonds, eggs, and may contain traces of dairy and gluten.Storage Instructions: Store in a cool, dry place or refrigerate. Best enjoyed at room temperature.",
+        "image_url": "images/French/macaron.jpg",
+        "price": 6.5,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3242",
+        "name": "Lemon Pie",
+        "description": "A tangy and sweet lemon pie with a buttery, crumbly crust and a smooth lemon custard filling. This refreshing dessert is topped with a light meringue or a dusting of powdered sugar for the perfect balance of flavors.Key Ingredients: Lemon juice, eggs, sugar, butter, and a shortbread crust.Allergens: Contains eggs, butter, and gluten; may contain traces of nuts.Storage Instructions: Keep refrigerated. Best served chilled or slightly warm.",
+        "image_url": "images/French/lemon pie.webp",
+        "price": 9.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3243",
+        "name": "French Crepe",
+        "description": "A thin and delicate French crepe, golden and soft, perfect for both sweet and savory fillings. Light in texture and rich in flavor, it’s a versatile treat loved around the world.Key Ingredients: Wheat flour, eggs, milk, butter, and sugar.Allergens: Contains gluten, eggs, and dairy.Storage Instructions: Best served fresh. Store in a cool, dry place or refrigerate. Reheat gently before serving.",
+        "image_url": "images/French/french crepe.webp",
+        "price": 5.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3244",
+        "name": "Éclair",
+        "description": "A classic French pastry with a light and airy choux shell, filled with rich cream and topped with a smooth chocolate glaze. A perfect blend of texture and flavor in every bite.Key Ingredients: Wheat flour, eggs, butter, milk, sugar, and chocolate.Allergens: Contains gluten, eggs, dairy, and may contain traces of nuts.Storage Instructions: Keep refrigerated. Best enjoyed chilled or slightly cool.",
+        "image_url": "images/French/Eclair.jpg",
+        "price": 10.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3245",
+        "name": "Tarte Tatin",
+        "description": "An elegant upside-down caramelized apple tart, featuring tender, golden apples nestled in a buttery, flaky crust. This classic French dessert offers a perfect balance of sweetness and rich caramel flavor.Key Ingredients: Apples, sugar, butter, and puff pastry.Allergens: Contains gluten and butter; may contain traces of nuts.Storage Instructions: Store in a cool, dry place. Best served warm with a scoop of vanilla ice cream or whipped cream.",
+        "image_url": "images/French/Tarte Tatin.jpg",
+        "price": 15.5,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3246",
+        "name": "Cherry Cake",
+        "description": "Cherry Cake: A moist, sweet cake filled with vibrant cherries, offering a burst of flavor in every bite. This delightful dessert features a soft, buttery texture with the perfect balance of tart and sweet, making it a delicious treat for any occasion. Ideal for serving as an afternoon snack or a special dessert at gatherings. Main ingredients: Wheat flour, sugar, butter, eggs, cherries, baking powder, and vanilla extract. Allergens: Contains gluten, dairy, and eggs. Storage instructions: Store in a cool, dry place. Best enjoyed fresh but can be kept in an airtight container for a few days.",
+        "image_url": "images/Greek/cherry cake.jpg",
+        "price": 24.9,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "3247",
+        "name": "Baklava",
+        "description": "Baklava: A rich, sweet pastry made of layers of thin, flaky phyllo dough filled with a mixture of finely chopped nuts, typically walnuts or pistachios, and sweetened with honey or syrup. This traditional dessert is known for its delicate crunch and fragrant flavors.Perfect as a decadent treat after a meal or with a cup of tea or coffee.Main ingredients: Phyllo dough, nuts (walnuts or pistachios), butter, sugar, honey, or syrup.Allergens: Contains gluten and nuts. May contain traces of dairy.Storage instructions: Keep in a cool, dry place. Best enjoyed fresh but can be stored in an airtight container for several days.",
+        "image_url": "images/Greek/baklava.jpg",
+        "price": 6.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "3248",
+        "name": "Loukoumades",
+        "description": "Loukoumades: Golden, bite-sized doughnuts, deep-fried to perfection, with a crisp exterior and soft, airy interior. These traditional Greek treats are generously drizzled with honey syrup and sprinkled with cinnamon or crushed nuts for added flavor and texture.Perfect for sharing as a dessert or indulgent snack.Main ingredients: Flour, water, yeast, sugar, honey, and cinnamon.Allergens: Contains gluten. May contain traces of nuts if garnished.Storage instructions: Best enjoyed fresh and warm. If needed, store in an airtight container and reheat lightly before serving.",
+        "image_url": "images/Greek/Loukoumades.jpg",
+        "price": 16.9,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "3249",
+        "name": "Cannoli",
+        "description": "Cannoli: Crispy, tube-shaped pastry shells filled with a smooth, sweet ricotta cheese filling, often enhanced with chocolate chips, candied fruit, or pistachios. This iconic Italian dessert offers a delightful contrast between the crunchy shell and creamy filling, making it a beloved treat.Perfect for serving at celebrations or as an indulgent dessert after a meal.Main ingredients: Phyllo dough, ricotta cheese, sugar, chocolate chips, pistachios, and vanilla extract.Allergens: Contains gluten, dairy, and eggs.Storage instructions: Keep the shells and filling separate until ready to serve. Store in an airtight container in a cool place. Best enjoyed fresh.",
+        "image_url": "images/Italian/Cannoli.jpg",
+        "price": 13.5,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "3250",
+        "name": "Dorayaki",
+        "description": "Dorayaki: A traditional Japanese sweet made of two soft, fluffy pancakes filled with a smooth red bean paste (anko). This beloved dessert is sweet yet not overly rich, with a perfect balance of flavors and textures from the soft pancake and the slightly earthy sweetness of the red bean filling.Ideal as a snack with tea or as a delightful treat any time of day.Main ingredients: Wheat flour, eggs, sugar, honey, and red bean paste (anko).Allergens: Contains gluten, eggs, and possibly soy.Storage instructions: Keep in an airtight container at room temperature. Best enjoyed fresh, but can be stored for a few days.",
+        "image_url": "images/Japanese/Dorayaki.jpg",
+        "price": 20.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "3251",
+        "name": "Vanilla Crème Brûlée",
+        "description": "Vanilla Crème Brûlée: A rich, velvety custard dessert with a delicate vanilla flavor, topped with a crisp, caramelized sugar layer that provides a satisfying crunch with every spoonful. This classic French treat offers a perfect balance of smooth creaminess and sugary texture.Ideal for serving at dinner parties or as an indulgent dessert after a special meal.Main ingredients: Heavy cream, sugar, eggs, vanilla beans or extract.Allergens: Contains dairy and eggs.Storage instructions: Keep refrigerated in an airtight container. Best enjoyed chilled, within 1-2 days of preparation.",
+        "image_url": "images/French/vanilla creme brulee.jpg",
+        "price": 6.9,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "3252",
+        "name": "Tiramisu",
+        "description": "Tiramisu: A luscious, layered Italian dessert made of coffee-soaked ladyfingers, mascarpone cheese, and a rich cocoa powder topping. The combination of espresso and creamy filling creates a perfect balance of flavors, with a light, airy texture that melts in your mouth.Ideal for serving at dinner parties or as a comforting treat after a meal.Main ingredients: Mascarpone cheese, ladyfingers, espresso, sugar, eggs, cocoa powder, and rum (optional).Allergens: Contains dairy, eggs, and gluten.Storage instructions: Keep refrigerated in an airtight container. Best enjoyed within 1-2 days of preparation.",
+        "image_url": "images/Italian/Tiramisu.jpg",
+        "price": 79.9,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "3253",
+        "name": "Panna Cotta",
+        "description": "Panna Cotta: A smooth, creamy Italian dessert made with sweetened cream and set with gelatin, resulting in a silky, delicate texture. Often served with fruit compote, caramel, or chocolate, this versatile dessert offers a rich yet light flavor that melts in your mouth.Ideal for serving as a refreshing treat after a meal or at special gatherings.Main ingredients: Heavy cream, sugar, gelatin, vanilla extract.Allergens: Contains dairy.Storage instructions: Keep refrigerated in an airtight container. Best enjoyed chilled, within 2-3 days of preparation.",
+        "image_url": "images/Italian/Panna Cotta.jpg",
+        "price": 25.5,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "3254",
+        "name": "Mochi",
+        "description": "Mochi: A chewy, sweet Japanese rice cake made from glutinous rice that has been pounded into a smooth, sticky dough. It’s often filled with a variety of fillings, such as red bean paste, fruit, or ice cream, offering a unique combination of texture and flavor.Perfect as a snack or a light dessert for any occasion.Main ingredients: Glutinous rice flour, sugar, water, and various fillings like red bean paste or fruit.Allergens: Contains gluten (from rice flour). May contain traces of soy or dairy depending on the filling.Storage instructions: Store in an airtight container in the refrigerator. Best enjoyed fresh, but can be kept for a few days.",
+        "image_url": "images/Japanese/Mochi.jpg",
+        "price": 23.0,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "3255",
+        "name": "Dango",
+        "description": "Dango: A traditional Japanese snack made of skewered rice dumplings, typically served with a sweet soy sauce glaze. The chewy, sticky rice dumplings are perfectly complemented by the slightly savory and sweet sauce, creating a satisfying treat with every bite.Ideal for enjoying as a snack or dessert during festivals or casual gatherings.Main ingredients: Glutinous rice flour, sugar, soy sauce, and water.Allergens: Contains gluten (from rice flour). May contain traces of soy.Storage instructions: Keep refrigerated in an airtight container. Best enjoyed fresh, but can be stored for a few days.",
+        "image_url": "images/Japanese/Dango.jpg",
+        "price": 14.5,
+        "code_category": "3",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "1230",
+        "name": "Pastis",
+        "description": "Pastis: A traditional French anise-flavored spirit, often enjoyed as an aperitif. This aromatic drink is made from a blend of herbs and spices, with a strong licorice flavor, and is typically diluted with cold water, turning it a milky white. Pastis is refreshing, with a slightly bitter edge, making it perfect for sipping on a warm day.Ideal for serving as a pre-meal drink, paired with appetizers or light snacks.Main ingredients: Aniseed, fennel, licorice, alcohol, and water.Allergens: May contain traces of licorice.Storage instructions: Store in a cool, dry place. Best served chilled or with ice.",
+        "image_url": "images/French/drinks/Pastis.jpg",
+        "price": 34.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "1231",
+        "name": "Champagne",
+        "description": "Champagne: A sparkling wine from the Champagne region of France, known for its crisp, effervescent qualities and complex flavors. With notes of green apple, citrus, and sometimes brioche, Champagne is a luxurious and celebratory drink often enjoyed during special occasions or as an aperitif.Perfect for toasting at weddings, New Year’s Eve, or any festive gathering.Main ingredients: Grapes (typically Chardonnay, Pinot Noir, and Pinot Meunier), yeast, and sugar.Allergens: Contains sulfites.Storage instructions: Store in a cool, dark place. Best served chilled, ideally between 45-50°F (7-10°C).",
+        "image_url": "images/French/drinks/champagne.jpg",
+        "price": 49.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "1232",
+        "name": "Bordeaux Wine",
+        "description": "Bordeaux Wine: A prestigious French wine originating from the Bordeaux region, renowned for its rich flavors and balanced structure. Bordeaux wines can range from robust reds with notes of dark fruit, tobacco, and oak to crisp whites with hints of citrus and honey. Known for their complexity and aging potential, these wines are a cornerstone of fine dining.Perfect for pairing with red meats, hearty stews, or a fine cheese platter.Main ingredients: Grapes (common varieties include Cabernet Sauvignon, Merlot, Cabernet Franc, Sauvignon Blanc, and Sémillon), yeast.Allergens: Contains sulfites.Storage instructions: Store in a cool, dark place, lying horizontally if corked. Best served at 60–65°F (16–18°C) for reds and 45–50°F (7–10°C) for whites.",
+        "image_url": "images/French/drinks/Bordeaux Wine.jpg",
+        "price": 79.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "1233",
+        "name": "Retsina",
+        "description": "Retsina: A traditional Greek white or rosé wine infused with the distinct aroma of pine resin. This unique wine offers a refreshing taste with hints of citrus, herbal notes, and a subtle resinous finish, creating a flavor profile deeply rooted in Greek winemaking heritage.Ideal for pairing with Mediterranean dishes, grilled seafood, or light appetizers.Main ingredients: Grapes (typically Savatiano, Assyrtiko, or Rhoditis varieties), pine resin, yeast.Allergens: Contains sulfites.Storage instructions: Store in a cool, dark place. Best served chilled at 50–54°F (10–12°C). Consume within a few days after opening for optimal freshness.",
+        "image_url": "images/Greek/drinks/Retsina.webp",
+        "price": 89.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "1234",
+        "name": "Ouzo",
+        "description": "Ouzo: A traditional Greek anise-flavored aperitif, known for its bold licorice-like taste and aromatic profile. Often diluted with water or served over ice, ouzo turns a milky white when mixed, creating a refreshing and distinctive drink that embodies Greek culture.Perfect for enjoying with small plates of meze, such as olives, grilled seafood, and feta cheese.Main ingredients: Distilled alcohol, anise, and a blend of herbs and spices.Allergens: May contain traces of licorice.Storage instructions: Store in a cool, dry place. Best served chilled or with ice, and typically enjoyed in small sips.",
+        "image_url": "images/Greek/drinks/ouzo.jpg",
+        "price": 67.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "1235",
+        "name": "Limoncello",
+        "description": "Limoncello: A vibrant Italian liqueur made from sun-ripened lemon peels, sugar, and alcohol. This sweet, zesty drink offers an intense citrus flavor with a smooth, refreshing finish, making it a beloved digestif or a flavorful addition to cocktails.Ideal for serving chilled after a meal or as a refreshing treat on a warm day.Main ingredients: Lemon zest, sugar, alcohol, and water.Allergens: None (may contain traces of citrus allergens).Storage instructions: Store in the refrigerator or freezer for optimal freshness. Best served ice-cold.",
+        "image_url": "images/Italian/drinks/Limoncello.jpg",
+        "price": 18.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "1236",
+        "name": "Campari",
+        "description": "Campari: A vibrant, bittersweet Italian aperitif with a striking red hue. Known for its complex flavor profile, Campari combines notes of orange peel, herbs, and spices with a pleasantly bitter finish, making it a key ingredient in classic cocktails like the Negroni and Americano.Perfect for sipping before meals or mixing into sophisticated cocktails.Main ingredients: Infused herbs, fruit, and aromatic plants in alcohol and water.Allergens: Contains sulfites.Storage instructions: Store in a cool, dry place. Serve over ice, with soda, or as part of a cocktail.",
+        "image_url": "images/Italian/drinks/Campari.jpg",
+        "price": 21.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 5
+    }
+    ,
+    {
+        "code": "1237",
+        "name": "Shochu",
+        "description": "Shochu: A versatile Japanese distilled spirit with a smooth, mild flavor, traditionally made from barley, sweet potatoes, or rice. Shochu can range from earthy and robust to light and nutty, depending on its base ingredient and distillation method. It is typically enjoyed straight, diluted with water, on the rocks, or mixed with hot water.Perfect for pairing with a variety of dishes, from sushi and sashimi to grilled meats and hearty stews.Main ingredients: Barley, sweet potatoes, rice, buckwheat, or other grains.Allergens: May contain traces of gluten, depending on the base ingredient.Storage instructions: Store in a cool, dry place. Serve at room temperature, chilled, or warmed,",
+        "image_url": "images/Japanese/drinks/Shochu.jpg",
+        "price": 19.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "1238",
+        "name": "Sake",
+        "description": "Sake: A traditional Japanese rice wine brewed from fermented rice, offering a smooth, mildly sweet flavor with subtle umami notes. Sake can range from light and dry to rich and aromatic, with a versatile profile that complements a wide variety of Japanese dishes.Perfect for serving with sushi, sashimi, grilled fish, or light appetizers.Main ingredients: Rice, water, yeast, and koji mold.Allergens: Typically allergen-free but may contain traces of gluten depending on production methods.Storage instructions: Store in a cool, dark place. Once opened, refrigerate and consume within a few days. Can be served chilled, at room temperature, or warm, depending on the type and occasion.",
+        "image_url": "images/Japanese/drinks/Sake.jpg",
+        "price": 25.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "1239",
+        "name": "Macchiato",
+        "description": "Macchiato: An innovative twist on traditional coffee, where cold milk is poured first, and hot espresso or coffee is added afterward. This method creates a creamy, layered effect and alters the balance of flavors, resulting in a smoother, slightly sweeter coffee experience.Perfect for enjoying as a morning pick-me-up or a refreshing afternoon treat.Main ingredients: Fresh milk (cold or steamed) and espresso or brewed coffee.Allergens: Contains dairy. Non-dairy alternatives can be used.Storage instructions: Best prepared fresh. If needed, refrigerate and consume within a few hours. Serve immediately for optimal flavor.",
+        "image_url": "images/French/drinks/Reverse coffee.png",
+        "price": 5.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "1240",
+        "name": "Iced Green Tea",
+        "description": "Iced Green Tea: A refreshing and healthy beverage made by brewing green tea leaves, cooling the infusion, and serving it over ice. With its light, grassy flavor and subtle hints of sweetness or citrus (when garnished), iced green tea is a perfect choice for staying hydrated and energized.Ideal for enjoying on warm days or as a calming drink any time of year.Main ingredients: Green tea leaves or tea bags, water, and optional sweeteners or lemon.Allergens: None (unless flavored with additives).Storage instructions: Store brewed tea in the refrigerator and consume within 24 hours. Serve over ice and garnish as desired.",
+        "image_url": "images/Japanese/drinks/Iced green tea.jpg",
+        "price": 3.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "1241",
+        "name": "Parfait Coffee",
+        "description": "Parfait Coffee: A layered coffee dessert combining rich coffee, creamy yogurt or whipped cream, and sweet toppings like granola, chocolate, or fruit. This indulgent treat offers a delightful mix of textures and flavors, balancing the boldness of coffee with the sweetness of creamy and crunchy elements.Perfect as a dessert or a luxurious afternoon pick-me-up.Main ingredients: Brewed coffee or espresso, yogurt or whipped cream, granola, chocolate shavings, or fruit.Allergens: Contains dairy. May contain nuts or gluten, depending on toppings.Storage instructions: Best prepared fresh. If pre-assembled, store in the refrigerator and consume within a few hours.",
+        "image_url": "images/Italian/drinks/Parfait coffee.jpg",
+        "price": 16.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "1242",
+        "name": "Espresso",
+        "description": "Espresso: A strong, concentrated coffee brewed by forcing hot water through finely-ground coffee beans, resulting in a rich, bold flavor with a layer of crema on top. Known for its intense aroma and deep, complex taste, espresso is the foundation of many popular coffee drinks, including lattes, cappuccinos, and americanos.Perfect for a quick energy boost or as the base for your favorite coffee beverages.Main ingredients: Freshly ground coffee beans and water.Allergens: None.Storage instructions: Best enjoyed fresh. Brew immediately before serving.",
+        "image_url": "images/Italian/drinks/expreso.jpg",
+        "price": 2.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "1243",
+        "name": "Cappuccino",
+        "description": "Cappuccino: A classic Italian coffee drink made with equal parts of espresso, steamed milk, and milk foam. The velvety foam on top adds a smooth texture and airy richness, balancing the strong flavor of the espresso. Often dusted with cocoa powder or cinnamon, cappuccino offers a comforting and indulgent experience.Perfect for a morning coffee or an afternoon treat.Main ingredients: Espresso, steamed milk, milk foam, and optional cocoa or cinnamon.Allergens: Contains dairy (can be substituted with non-dairy alternatives).Storage instructions: Best prepared fresh. Drink immediately after preparation for optimal flavor and texture.",
+        "image_url": "images/Italian/drinks/cappuccino.jpg",
+        "price": 4.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "1244",
+        "name": "Matcha",
+        "description": "Matcha: A finely ground powdered green tea made from specially grown tea leaves, offering a rich, earthy flavor with vegetal and slightly sweet notes. Unlike regular green tea, matcha is consumed whole, providing a more intense and concentrated experience. This vibrant green tea is packed with antioxidants and often used in both traditional tea ceremonies and modern drinks or desserts.Perfect for a mindful tea break or as an energizing addition to smoothies, lattes, and baked goods.Main ingredients: Matcha powder (green tea leaves).Allergens: None.Storage instructions: Store in an airtight container in a cool, dark place to preserve freshness and flavor. Best enjoyed within a few weeks of opening.",
+        "image_url": "images/Japanese/drinks/Matcha.png",
+        "price": 8.99,
+        "code_category": "4",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "9810",
+        "name": "Pastitsio",
+        "description": "Pastitsio: A classic Greek baked pasta dish, often compared to lasagna, consisting of layers of pasta, a rich ground meat sauce (typically beef or lamb), and a creamy béchamel sauce. The top layer is golden and crispy, while the inside remains comforting and flavorful, offering a perfect balance of savory, creamy, and slightly spiced flavors.Ideal for serving as a hearty main course for family meals or gatherings.Main ingredients: Pasta (usually tubular), ground beef or lamb, onions, tomatoes, béchamel sauce (butter, flour, milk, eggs), and spices (cinnamon, nutmeg).Allergens: Contains gluten, dairy, and eggs.Storage instructions: Store in an airtight container in the refrigerator. Best reheated in the oven for optimal texture. Can be kept for up to 3 days.",
+        "image_url": "images/Greek/Pastitsio.webp",
+        "price": 17.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9811",
+        "name": "Lasagna",
+        "description": "Lasagna: Italian dish with layers of pasta, meat sauce, béchamel sauce, and melted cheese. A comforting, hearty meal perfect for gatherings.Main ingredients: Lasagna noodles, ground meat, tomato sauce, béchamel, mozzarella, Parmesan, garlic, spices.Allergens: Contains gluten, dairy, and eggs.Storage instructions: Store in the fridge for 3-4 days, or freeze for longer storage. Reheat before serving.",
+        "image_url": "images/Italian/lazanya.jpeg",
+        "price": 19.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9811",
+        "name": "Creamy Pasta",
+        "description": "Creamy Pasta: A rich and velvety dish made with pasta coated in a luscious cream-based sauce, often enhanced with garlic, Parmesan cheese, and herbs. Optional additions like chicken, mushrooms, or spinach add extra flavor and texture.Main ingredients: Pasta, heavy cream, Parmesan cheese, garlic, butter, and optional toppings.Allergens: Contains gluten and dairy.Storage instructions: Store in an airtight container in the refrigerator for up to 2-3 days. Reheat gently for best results.",
+        "image_url": "images/Italian/Creamy pasta.jpg",
+        "price": 15.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9812",
+        "name": "Papardelle Salmon",
+        "description": "Pappardelle Salmon: A flavorful Italian dish featuring wide, flat pappardelle pasta tossed in a creamy sauce with tender pieces of salmon, garlic, and fresh herbs. The rich, silky sauce perfectly complements the delicate flavor of the salmon.Main ingredients: Pappardelle pasta, salmon, heavy cream, garlic, Parmesan cheese, and fresh dill or parsley.Allergens: Contains gluten, dairy, and fish.Storage instructions: Store in an airtight container in the refrigerator for up to 2 days. Reheat gently to preserve the texture and flavor.",
+        "image_url": "images/Italian/papardela salmon.jpg",
+        "price": 21.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9813",
+        "name": "Ravioli Cheese",
+        "description": "Ravioli Cheese: Soft, delicate pasta pockets filled with a creamy cheese mixture, typically ricotta, Parmesan, or mozzarella. These flavorful bites are often served with marinara sauce, butter and sage, or a light cream sauce for a comforting and satisfying dish.Main ingredients: Ravioli pasta, ricotta cheese, Parmesan, eggs, and seasoning.Allergens: Contains gluten, dairy, and eggs.Storage instructions: Store in an airtight container in the refrigerator for up to 2 days. Best enjoyed fresh or reheated gently.",
+        "image_url": "images/Italian/ravioli-gvinot.jpg",
+        "price": 18.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9814",
+        "name": "Ramen",
+        "description": "Ramen: A flavorful Japanese noodle soup featuring wheat noodles in a savory broth, topped with ingredients like sliced pork, soft-boiled eggs, green onions, seaweed, and bamboo shoots. The broth varies from rich and creamy (tonkotsu) to light and clear (shoyu or shio), offering a comforting and customizable dish.Main ingredients: Wheat noodles, broth (pork, chicken, miso, or soy-based), and toppings like eggs, pork, and vegetables.Allergens: Contains gluten, soy, and sometimes eggs.Storage instructions: Best enjoyed fresh. If storing, keep broth and noodles separate to maintain texture, and consume within 1-2 days. Reheat gently before serving.",
+        "image_url": "images/Japanese/Ramen.jpg",
+        "price": 14.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "9815",
+        "name": "Onigiri",
+        "description": "Onigiri: A traditional Japanese snack made of compacted rice, often shaped into triangles or rounds and filled with ingredients like salted salmon, pickled plum (umeboshi), or tuna with mayonnaise. Wrapped in a sheet of nori (seaweed), onigiri is a portable and satisfying meal or snack.Main ingredients: Cooked rice, nori, and fillings such as salmon, umeboshi, or tuna.Allergens: May contain fish, soy, or sesame, depending on the filling.Storage instructions: Best enjoyed fresh. If storing, wrap tightly in plastic and refrigerate for up to a day. Allow to come to room temperature before eating for the best texture.",
+        "image_url": "images/Japanese/Ongiri.jpg",
+        "price": 29.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "9816",
+        "name": "Pizza",
+        "description": "Pizza: A globally beloved dish originating from Italy, featuring a thin or thick crust topped with tomato sauce, melted cheese, and a variety of toppings such as vegetables, meats, and herbs. Pizza offers endless customization, making it a versatile choice for any meal.Main ingredients: Pizza dough, tomato sauce, mozzarella cheese, and optional toppings like pepperoni, mushrooms, or basil.Allergens: Contains gluten and dairy.Storage instructions: Store leftovers in an airtight container in the refrigerator for up to 2-3 days. Reheat in an oven or skillet for the best texture.",
+        "image_url": "images/Italian/pizza.jpg",
+        "price": 16.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9817",
+        "name": "Tiropita",
+        "description": "Tiropita: A traditional Greek savory pie made with layers of flaky phyllo dough filled with a rich mixture of cheeses, typically feta and ricotta, combined with eggs for a creamy texture. This golden, crispy pastry is a delicious snack or appetizer.Main ingredients: Phyllo dough, feta cheese, ricotta cheese, eggs, and butter.Allergens: Contains gluten, dairy, and eggs.Storage instructions: Store in an airtight container in the refrigerator for up to 2-3 days. Reheat in the oven to restore crispiness before serving.",
+        "image_url": "images/Greek/Tiropita.webp",
+        "price": 10.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9818",
+        "name": "Baguette",
+        "description": "Baguette: A classic French bread known for its long, slender shape, crisp golden crust, and soft, airy interior. With its mild flavor and versatile texture, baguettes are perfect for sandwiches, cheese pairings, or simply enjoyed with butter.Main ingredients: Wheat flour, water, yeast, and salt.Allergens: Contains gluten.Storage instructions: Best enjoyed fresh on the day of baking. Store in a paper bag at room temperature for up to 1 day or freeze for longer storage. Reheat briefly in the oven to refresh the crust.",
+        "image_url": "images/French/bagutte.jpg",
+        "price": 5.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9819",
+        "name": "Spanakopita",
+        "description": "Spanakopita: A traditional Greek savory pie made with layers of crispy phyllo dough filled with a flavorful mixture of spinach, feta cheese, onions, and herbs like dill and parsley. This golden, flaky pastry is a beloved dish, perfect as a snack, appetizer, or light meal.Main ingredients: Phyllo dough, spinach, feta cheese, onions, eggs, and olive oil.Allergens: Contains gluten, dairy, and eggs.Storage instructions: Store in an airtight container in the refrigerator for up to 2-3 days. Reheat in the oven to restore crispiness before serving.",
+        "image_url": "images/Greek/Spanakopita.png",
+        "price": 11.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9820",
+        "name": "Coq au Vin",
+        "description": "Coq au Vin: A classic French dish of chicken braised in red wine with mushrooms, onions, garlic, and aromatic herbs. This rich, hearty stew combines tender meat with a deeply flavorful sauce, making it a comforting and elegant meal.Main ingredients: Chicken, red wine, mushrooms, pearl onions, garlic, bacon, and herbs like thyme and bay leaf.Allergens: None typically, but may contain sulfites from the wine.Storage instructions: Store in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop for best results.",
+        "image_url": "images/French/Coq au Vin.jpeg",
+        "price": 24.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9821",
+        "name": "Boeuf Bourguignon",
+        "description": "Boeuf Bourguignon: A classic French stew made with tender beef slow-cooked in red wine, enriched with onions, carrots, mushrooms, garlic, and aromatic herbs. This hearty dish is known for its deep, savory flavors and luxurious, velvety sauce.Main ingredients: Beef, red wine, carrots, pearl onions, mushrooms, garlic, bacon, and herbs like thyme and bay leaf.Allergens: None typically, but may contain sulfites from the wine.Storage instructions: Store in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop for the best taste. The flavors improve with time!",
+        "image_url": "images/French/Boeuf Bourguignon.jpg",
+        "price": 26.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9822",
+        "name": "Souvlaki",
+        "description": "Souvlaki: A popular Greek dish consisting of marinated meat (usually pork, chicken, or lamb) skewered and grilled to perfection. Often served with pita bread, tzatziki sauce, fresh vegetables, or as part of a platter with rice or salad, souvlaki offers a flavorful and satisfying meal.Main ingredients: Meat (pork, chicken, or lamb), olive oil, lemon juice, garlic, oregano, and optional vegetables for grilling.Allergens: None typically, but may contain gluten or dairy if served with pita or tzatziki.Storage instructions: Store cooked souvlaki in an airtight container in the refrigerator for up to 2 days. Reheat on a grill or stovetop for the best flavor.",
+        "image_url": "images/Greek/Souvlaki.webp",
+        "price": 36.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9823",
+        "name": "Gyros",
+        "description": "Gyros: A beloved Greek dish made from seasoned meat (usually pork, chicken, or lamb) cooked on a vertical rotisserie, sliced thin, and served in warm pita bread. It's traditionally topped with fresh vegetables like tomatoes and onions, and drizzled with creamy tzatziki sauce, creating a flavorful and satisfying meal.Main ingredients: Rotisserie-cooked meat, pita bread, tomatoes, onions, tzatziki sauce, and spices (oregano, garlic, paprika).Allergens: Contains gluten (pita) and dairy (tzatziki).Storage instructions: Store leftover meat and toppings separately in airtight containers in the refrigerator for up to 2 days. Reheat the meat before assembling.",
+        "image_url": "images/Greek/Gyros.jpg",
+        "price": 15.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9824",
+        "name": "Yakitori",
+        "description": "Yakitori: A popular Japanese dish consisting of skewered and grilled chicken, often served with a sweet and savory tare sauce or simply seasoned with salt. The chicken is typically grilled over charcoal, giving it a smoky flavor, and may include different parts of the chicken, such as thigh, breast, or even liver.Main ingredients: Chicken (thigh, breast, or liver), tare sauce (soy sauce, mirin, sake, sugar), and optional vegetables (like green onions or bell peppers).Allergens: Contains soy and potentially gluten from soy sauce.Storage instructions: Store in an airtight container in the refrigerator for up to 2 days. Reheat by grilling or in a hot pan to maintain flavor and texture.",
+        "image_url": "images/Japanese/Yakitori.jpg",
+        "price": 43.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "9825",
+        "name": "Foie Gras",
+        "description": "Foie Gras: A luxurious French delicacy made from the liver of a specially fattened duck or goose. Known for its rich, buttery flavor and smooth texture, foie gras is often served as a pâté, mousse, or seared and paired with sweet accompaniments like fruit compotes or balsamic reduction.Main ingredients: Duck or goose liver, salt, pepper, and optional spices or brandy.Allergens: Contains dairy and sometimes alcohol, depending on preparation.Storage instructions: Store in the refrigerator, and consume within a few days if fresh. Foie gras pâté or mousse can be stored in an airtight container for up to a week.",
+        "image_url": "images/French/Foie Gras.jpg",
+        "price": 34.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9826",
+        "name": "Ratatouille",
+        "description": "Ratatouille: A classic French Provençal dish made with a medley of stewed vegetables, including eggplant, zucchini, bell peppers, tomatoes, and onions. Seasoned with garlic, olive oil, and herbs like thyme and basil, ratatouille is a flavorful and healthy dish that can be served as a side or main course.Main ingredients: Eggplant, zucchini, bell peppers, tomatoes, onions, garlic, olive oil, and herbs.Allergens: None typically.Storage instructions: Store in an airtight container in the refrigerator for up to 3 days. Reheat gently on the stovetop or serve cold as a salad.",
+        "image_url": "images/French/ratatouille.jpg",
+        "price": 56.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9827",
+        "name": "Potato Gratin",
+        "description": "Potato Gratin: A rich and creamy French dish made with thinly sliced potatoes baked in a luxurious mixture of cream, garlic, and cheese, often topped with a golden, crispy layer of melted cheese. This comforting side dish pairs perfectly with roasted meats or as part of a festive meal.Main ingredients: Potatoes, heavy cream, garlic, butter, and cheese (e.g., Gruyère or Parmesan).Allergens: Contains dairy.Storage instructions: Store in an airtight container in the refrigerator for up to 3 days. Reheat in the oven to restore creaminess and a crispy top.",
+        "image_url": "images/French/potato gratin.jpg",
+        "price": 13.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 7
+    },
+    {
+        "code": "9828",
+        "name": "Moussaka",
+        "description": "A Greek baked dish with layers of eggplant, meat sauce, and béchamel.",
+        "image_url": "images/Greek/moussaka.jpg",
+        "price": 19.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "9829",
+        "name": "Creamed Potato",
+        "description": "Smooth and creamy mashed potatoes, often served as a side.",
+        "image_url": "images/Italian/Creamed potato.jpg",
+        "price": 11.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "9830",
+        "name": "Miso Soup",
+        "description": "A Japanese soup made with miso paste, tofu, and seaweed.",
+        "image_url": "images/Japanese/Miso Soup.webp",
+        "price": 28.99,
+        "code_category": "2",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "4520",
+        "name": "Saganaki",
+        "description": "Pan-fried Greek cheese served as an appetizer.",
+        "image_url": "images/Greek/Saganaki.jpg",
+        "price": 9.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "4521",
+        "name": "Arancini",
+        "description": "Italian deep-fried rice balls filled with cheese and ragu.",
+        "image_url": "images/Italian/Arancini.jpg",
+        "price": 8.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "4522",
+        "name": "Tempura",
+        "description": "Lightly battered and deep-fried vegetables or seafood, a Japanese specialty.",
+        "image_url": "images/Japanese/Tempura.jpg",
+        "price": 10.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "4523",
+        "name": "Takoyaki",
+        "description": "Japanese octopus balls topped with sauce and bonito flakes.",
+        "image_url": "images/Japanese/Takoyaki.jpg",
+        "price": 23.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "4524",
+        "name": "Greek Salad",
+        "description": "Fresh salad with tomatoes, cucumbers, onions, olives, and feta cheese.",
+        "image_url": "images/Greek/Greek salad6.webp",
+        "price": 6.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "4525",
+        "name": "Tzatziki",
+        "description": "Greek yogurt dip with cucumber, garlic, and dill.",
+        "image_url": "images/Greek/Tzatziki.jpg",
+        "price": 5.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "4526",
+        "name": "Dolmades",
+        "description": "Grape leaves stuffed with rice, herbs, and occasionally meat.",
+        "image_url": "images/Greek/Dolmades.jpg",
+        "price": 19.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 6
+    },
+    {
+        "code": "4527",
+        "name": "Carpaccio",
+        "description": "Thinly sliced raw meat or fish, typically served as an Italian appetizer.",
+        "image_url": "images/Italian/carpaccio.jpg",
+        "price": 12.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "4528",
+        "name": "Bruschetta",
+        "description": "Grilled bread topped with tomatoes, garlic, and olive oil.",
+        "image_url": "images/Italian/bruschetta.jpg",
+        "price": 13.0,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 5
+    },
+    {
+        "code": "4529",
+        "name": "Edamame",
+        "description": "Boiled soybeans in the pod, lightly salted.",
+        "image_url": "images/Japanese/Edamame.jpg",
+        "price": 16.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 8
+    },
+    {
+        "code": "4530",
+        "name": "Gyoza",
+        "description": "Japanese pan-fried dumplings filled with meat and vegetables.",
+        "image_url": "images/Japanese/Gyoza2.jpg",
+        "price": 56.99,
+        "code_category": "1",
+        "in_stock": true,
+        "location": 8
+    }
+]

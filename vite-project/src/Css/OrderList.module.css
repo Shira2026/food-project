@@ -1,0 +1,35 @@
+.orderList {
+    padding: 1rem;
+  }
+  
+  .filters {
+    margin-bottom: 1rem;
+  }
+  
+  .filters label {
+    margin-right: 1rem;
+  }
+  
+  .orderItems {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .orderItem {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .orderItem:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .noOrders {
+    font-style: italic;
+    color: #666;
+  }
+  
